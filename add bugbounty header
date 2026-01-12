@@ -1,0 +1,4 @@
+ sudo dirsearch -u https://example.com  -w /usr/share/wordlists/bitrix-wordlist.txt  -d=X-Bug-Bounty:your_nickname -x 404
+
+
+в Burpsuite match/replace  ничего заменяем на Bug-Bounty:your_nickname
